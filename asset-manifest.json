@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/BusTraveller/static/css/main.8a6fda80.css",
+    "main.js": "/BusTraveller/static/js/main.9ac8e1ba.js",
+    "static/js/453.24881726.chunk.js": "/BusTraveller/static/js/453.24881726.chunk.js",
+    "index.html": "/BusTraveller/index.html",
+    "main.8a6fda80.css.map": "/BusTraveller/static/css/main.8a6fda80.css.map",
+    "main.9ac8e1ba.js.map": "/BusTraveller/static/js/main.9ac8e1ba.js.map",
+    "453.24881726.chunk.js.map": "/BusTraveller/static/js/453.24881726.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8a6fda80.css",
+    "static/js/main.9ac8e1ba.js"
+  ]
+}
